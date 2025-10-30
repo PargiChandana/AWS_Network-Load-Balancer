@@ -9,6 +9,3 @@ crash.log
 *.pem
 *.key
 *.json
-
-# Other
-*.log
